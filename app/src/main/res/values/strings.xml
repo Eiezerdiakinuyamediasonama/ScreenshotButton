@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">&amp;ŁḌ jarvis1</string>
+    <string name="button_text_label">jù$t Ð@ ìt</string>
+    <string name="service_label">Screenshot Button service</string>
+    <string name="service_description">Affiche un bouton flottant qui capture l\'écran d\'un seul toucher.</string>
+    <string name="service_summary">Bouton flottant de capture d\'écran</string>
+    <string name="urlreader_label">Screenshot Button — lien web</string>
+    <string name="urlreader_description">Lit l\'adresse de la page web ouverte pour l\'ajouter à la capture.</string>
+    <string name="urlreader_summary">Capture le lien des pages web</string>
+
+    <string name="intro">Deux autorisations sont nécessaires, une seule fois :\n\n1. Afficher par-dessus les autres applis (le bouton flottant).\n2. Activer le service d\'accessibilité (la capture d\'écran).\n\nUne fois les deux accordées, le bouton flottant apparaît et reste à l\'écran.</string>
+
+    <string name="grant_overlay">1. Autoriser l\'affichage par-dessus les autres applis</string>
+    <string name="enable_accessibility">2. Activer le service d\'accessibilité</string>
+
+    <string name="status_overlay">Affichage par-dessus : %1$s</string>
+    <string name="status_accessibility">Service d\'accessibilité : %1$s</string>
+    <string name="status_ready">✓ Tout est prêt. Le bouton flottant est actif.</string>
+    <string name="status_incomplete">Termine les étapes ci-dessus pour activer le bouton.</string>
+    <string name="yes">accordé</string>
+    <string name="no">non accordé</string>
+
+    <string name="setup_title">Configuration (une seule fois)</string>
+    <string name="section_floating_button">BOUTON FLOTTANT</string>
+    <string name="size_label">Taille</string>
+    <string name="opacity_label">Opacité</string>
+    <string name="hide_label">Masquer le bouton</string>
+    <string name="hide_sub">Cache le bouton flottant à l\'écran</string>
+    <string name="weblink_label">Garder le lien des pages web</string>
+    <string name="weblink_sub">Ajoute l\'URL sous la capture d\'un site + une notification pour y revenir</string>
+    <string name="native_label">Capture native d\'Android (lien cliquable)</string>
+    <string name="native_sub">Le bouton déclenche la capture du système → garde la pastille lien cliquable d\'Android. (La barre d\'aperçu d\'Android s\'affiche, et nos options perso ci-dessus ne s\'appliquent plus.)</string>
+
+    <string name="weblink_channel">Liens des captures web</string>
+    <string name="weblink_title">Capture d\'une page web</string>
+    <string name="weblink_reopen">Rouvrir le site</string>
+
+    <string name="links_header">LIENS RÉCENTS (CAPTURES WEB)</string>
+    <string name="links_empty">Aucun lien pour l\'instant. Capture une page web pour le voir ici.</string>
+    <string name="links_open">Rouvrir</string>
+
+    <string name="capture_button_desc">Capturer l\'écran</string>
+    <string name="overlay_permission_missing">Autorisation d\'affichage manquante.</string>
+    <string name="capture_failed">Échec de la capture.</string>
+    <string name="capture_failed_code">Échec de la capture (code %1$d).</string>
+    <string name="save_failed">Échec de l\'enregistrement.</string>
+    <string name="saved">Enregistré : %1$s</string>
+</resources>
