@@ -2,7 +2,13 @@
 
 An Android app that puts a **floating button** on your screen. **One tap takes a screenshot**, from any app, with no permission pop-up every time.
 
-I built it because taking screenshots on my phone (Samsung Galaxy S23 Ultra) took too many steps. I designed and built it with the help of Claude (AI), learning Android and Kotlin as I went.
+## Why I built it
+
+I take a lot of screenshots on my phone (Samsung Galaxy S23 Ultra): to save information, show something to someone, or keep a web page for later. I used to use an app called **SCAR** that put a floating button on the screen: one tap, and the screenshot was taken. Then, after an update, SCAR started showing a **permission pop-up before every single capture**. One tap became three, every time.
+
+I couldn't find a replacement that worked the old way, so I decided to build my own. The goal was simple: **one tap = one screenshot, with no pop-up, ever.** It's part of a bigger idea I follow in all my projects: cut down the time that small, repeated tasks take.
+
+I designed and built it with the help of Claude (AI) in Android Studio, learning Android and Kotlin as I went. The trick that made it possible is Android's Accessibility screenshot feature: you give permission once in the settings, and after that the app can capture the screen without asking again. Once the basic button worked, I added the extras I wanted in daily use: changing the button's size and transparency, keeping the link of web pages I capture, and a list of recent links.
 
 *Version française : [README.fr.md](README.fr.md)*
 
