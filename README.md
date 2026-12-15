@@ -4,17 +4,28 @@ An Android app that puts a **floating button** on your screen. **One tap takes a
 
 ## Why I built it
 
-I take a lot of screenshots on my phone (Samsung Galaxy S23 Ultra): to save information, show something to someone, or keep a web page for later. I used to use an app called **SCAR** that put a floating button on the screen: one tap, and the screenshot was taken. Then, after an update, SCAR started showing a **permission pop-up before every single capture**. One tap became three, every time.
+I wanted screenshots to be **faster**. I take a lot of them, often several in a row, and every way I had was too slow.
 
-I couldn't find a replacement that worked the old way, so I decided to build my own. The goal was simple: **one tap = one screenshot, with no pop-up, ever.** It's part of a bigger idea I follow in all my projects: cut down the time that small, repeated tasks take.
+### The other ways to take a screenshot, and why they were too slow
 
-I designed and built it with the help of Claude (AI) in Android Studio, learning Android and Kotlin as I went. The trick that made it possible is Android's Accessibility screenshot feature: you give permission once in the settings, and after that the app can capture the screen without asking again. Once the basic button worked, I added the extras I wanted in daily use: changing the button's size and transparency, keeping the link of web pages I capture, and a list of recent links.
+| Method | What you have to do | The problem |
+| --- | --- | --- |
+| **Built-in screenshot from the quick panel** (Android) | Pull the screen down, find the screenshot button, tap it | 2–3 moves for every single capture. Taking many screenshots quickly is almost impossible, because you have to pull the panel down again each time. |
+| **Button combination** (Android: power + volume down; iPhone: side button + volume up) | Press two physical buttons at the exact same time | Fast, but awkward with one hand, easy to miss (you lock the phone or change the volume instead), and tiring for many captures in a row. |
+| **SCAR**, another floating-button app I used before | Tap its floating button, then answer its questions | After an update it asked for **permission to confirm every screenshot**, and tapping the button first opened a menu asking if I wanted a **video, a picture or something else**. One tap became three. |
+| **ScreenshotButton** (this app) | **Tap the button. That's it.** | None: no menu, no confirmation, no pop-up. |
 
-*Version française : [README.fr.md](README.fr.md)*
+### Example: taking 5 screenshots in a row
 
-| The floating button on my home screen | The one-time setup screen |
-| --- | --- |
-| <img src="docs/floating-button.jpg" width="320" alt="Purple floating screenshot button on the home screen"> | <img src="docs/setup-screen.jpg" width="260" alt="Setup screen with permissions, button size, opacity and options"> |
+- **Quick panel:** pull down, tap, wait, pull down again, tap... about 10–15 moves, and you lose what was on screen while doing it.
+- **SCAR:** tap the button, choose "picture", confirm... about 15 taps.
+- **ScreenshotButton:** **5 taps.** The button is always on the screen, right where I put it, so I just tap it each time I want a capture.
+
+Being on the screen is what makes the difference: I don't search for anything or press physical buttons. I can drag the button anywhere so it never covers what I'm working on. That's why I put the words **"jùSt Ð@ ìt"** on it: one tap and it's done.
+
+### How I built it
+
+I couldn't find an app that worked this way, so I built my own with the help of Claude (AI) in Android Studio, learning Android and Kotlin as I went. The key was Android's Accessibility screenshot feature: you give permission **once** in the settings, and after that the app can capture the screen without ever asking again. It's part of a bigger idea I follow in all my projects: cut down the time that small, repeated tasks take.
 
 ## What it does
 
@@ -26,6 +37,21 @@ I designed and built it with the help of Claude (AI) in Android Studio, learning
 - **Native mode (optional).** The button can trigger Android's own screenshot instead, to keep Android's clickable link preview.
 
 The button hides itself for a split second during the capture, so it never appears in your screenshots.
+
+## The settings, and what each one does
+
+All settings are on the app's single setup screen (see the picture above):
+
+| Setting | What it does | Why it's useful |
+| --- | --- | --- |
+| **1. Allow display over other apps** | Lets the app draw the floating button on top of every other app | Without it the button can't appear. Asked only once. |
+| **2. Turn on the accessibility service** | Lets the app take the screenshot itself | This is what removes the confirmation pop-up. Asked only once. |
+| **Size** (slider) | Makes the button smaller or bigger | Small so it doesn't hide anything, or big so it's easy to hit. |
+| **Opacity** (slider) | Makes the button more see-through or fully solid | A see-through button stays out of the way while you read. |
+| **Hide the button** | Hides the floating button without uninstalling anything | For moments when you don't need it, like watching a video. |
+| **Keep the link of web pages** | When you capture a website, adds its address under the screenshot and sends a notification to reopen it | You can always find the page a screenshot came from. |
+| **Android's native capture** | The button triggers Android's own screenshot instead of the app's | Keeps Android's clickable link preview, but the custom options above no longer apply. |
+| **Recent links** | A list of the websites you captured, each with a "Reopen" button | One tap to go back to a page you saved. |
 
 ## How it works
 
