@@ -6,6 +6,10 @@ I built it because taking screenshots on my phone (Samsung Galaxy S23 Ultra) too
 
 *Version française : [README.fr.md](README.fr.md)*
 
+| The floating button on my home screen | The one-time setup screen |
+| --- | --- |
+| <img src="docs/floating-button.jpg" width="320" alt="Purple floating screenshot button on the home screen"> | <img src="docs/setup-screen.jpg" width="260" alt="Setup screen with permissions, button size, opacity and options"> |
+
 ## What it does
 
 - **Floating button, always on screen.** Drag it anywhere. One tap = one screenshot, saved to `Pictures/Screenshots`.
