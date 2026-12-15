@@ -2,6 +2,16 @@
 
 An Android app that puts a **floating button** on your screen. **One tap takes a screenshot**, from any app, with no permission pop-up every time.
 
+## What it looks like
+
+<p>
+  <img src="docs/floating-button.jpg" width="380" alt="The round floating button over another app">
+  &nbsp;
+  <img src="docs/setup-screen.jpg" width="220" alt="The app's setup screen: permissions, button size and opacity, hide button, keep web links">
+</p>
+
+*Left: the floating button stays on top of any app; one tap takes the screenshot. Right: the app's screen, with the one-time setup (display over other apps, accessibility service) and the settings (size, opacity, hide the button, keep the link of web pages).*
+
 ## Why I built it
 
 I wanted screenshots to be **faster**. I take a lot of them, often several in a row, and every way I had was too slow.
